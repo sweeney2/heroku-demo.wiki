@@ -29,10 +29,13 @@
     whitenoise==3.2.2
     ```
 
+ - created a new Django project `herokudemo`.
  - created `Procfile` with contents:
 
     ```
     web: gunicorn herokudemo.wsgi --log-file -
     ```
 
- - created a new Django project `herokudemo`.
+ - modify `herokudemo/settings.py`
+ - modify `herokudemo/wsgi.py`
+ - create blank file `herokudemo/static/blank.txt`
