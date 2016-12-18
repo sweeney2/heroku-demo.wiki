@@ -4,7 +4,7 @@
 
 ## Dec. 18, 2016
 
- - created this repository. link is [here](https://github.com/sweeney2/herokudemo).
+ - created this repository. link is [here](https://github.com/sweeney2/heroku-demo).
  - created a heroku app. link is [here](https://calm-escarpment-45678.herokuapp.com/).
  - created `runtime.txt` with contents:
 
