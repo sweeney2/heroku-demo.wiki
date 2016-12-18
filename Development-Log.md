@@ -39,3 +39,4 @@
  - modify `herokudemo/settings.py`
  - modify `herokudemo/wsgi.py`
  - create blank file `herokudemo/static/blank.txt`
+ - create app `hello`
