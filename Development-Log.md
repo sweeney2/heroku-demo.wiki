@@ -1,5 +1,7 @@
 # Development Log
 
+[Dec. 18, 2016](#dec-18-2016)
+
 ## Dec. 18, 2016
 
  - created this repository. link is [here](https://github.com/sweeney2/herokudemo).
