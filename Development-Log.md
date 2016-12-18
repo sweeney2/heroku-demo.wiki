@@ -1,4 +1,4 @@
-# Development Log
+# Contents
 
 [Dec. 18, 2016](#dec-18-2016)
 
